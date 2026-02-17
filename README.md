@@ -1,10 +1,9 @@
 ### 👋 hi there, I'm Dylan!
 
-##### I'm a full-stack web and Discord developer. In addition to my development experience, I have over 4 years of graphic design experience in Adobe Photoshop and similar programs.
+##### I'm a full-stack web and Discord developer. In addition to my development experience, I have over 5 years of graphic design experience in Adobe Photoshop and similar programs.
 
 - 🔭 I'm working on some projects, but they're very secret...
 - 📫 I can be reached by email. You can email me at dylan@thedylanator.com
-- 👦 He/Him
 
 Learn more about me at my [website](https://thedylanator.com).
 
