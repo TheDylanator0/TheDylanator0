@@ -7,12 +7,6 @@
 
 Learn more about me at my [website](https://thedylanator.com).
 
-<p float="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TheDylanator0&theme=buefy&show_icons=true" width="450" /> 
-</p>
-
-
-
 <!--
 **TheDylanator0/TheDylanator0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
